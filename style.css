@@ -1,0 +1,232 @@
+/*Estilo universal o general*/
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    box-sizing: border-box ;
+}
+ body{
+    background-color: #f5f5f5;
+    color: #333;
+    line-height: 1.6;
+ }
+
+.container{
+    width: 1200px;
+    margin:0 auto;
+    background-color: white;
+    box-shadow: 0 0 10px rgb(0, 0, 0, 0.1); 
+}
+
+/*Encabezado: 1200px x 250px*/
+header{
+    width: 1200px;
+    height: 250px;
+    background-image:url(img/Sin\ título-1.jpg);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.header-content{
+    text-align: center;
+    padding: 20px;
+}
+
+.header-content h1{
+    letter-spacing: 10px;
+    font-size: 40px;
+    margin-bottom: 10px;
+    text-shadow: 
+    0 0 10px #ffffff,
+    0 0 20px #f8f8f8,
+    0 0 30px #ffffff,
+    0 0 100px #ffffff,
+    0 0 150px #ffffff;
+    animation:  parpadeoNeon 1.5s infinite, pulsoColor 3s infinite;
+    color: rgb(0, 0, 0);
+    
+}
+
+.header-content p{
+    font-size: 20px;
+    margin-bottom: 10px;
+    font-weight: 300;              /* Delgado, elegante */
+    text-transform: lowercase;     /* minúsculas */
+    letter-spacing: 6px;
+    color: rgb(0, 0, 0);
+    padding: 20px;
+}
+
+/*Barra de navegación fija: 1200px x 60px*/
+
+nav{
+    width: 1200px;
+    height: 60px;
+    background-color: #3498db;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+nav ul{
+    display: flex;
+    list-style: none;
+}
+
+nav ul li{
+    margin: 0 20px;
+}
+
+nav ul li a{
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 15px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+nav ul li a:hover{
+    background-color: #2980b9;
+}
+
+/*Sección de conceptos: 1200px X 600px(6 conceptos)*/
+
+.conceptos{
+    width: 1200px;
+    min-height: 600px;
+    padding: 40px 20px;
+    background-color: #ecf0f1;
+    text-align: center;
+}
+
+.conceptos h2{
+    text-align: center;
+    margin-bottom: 30px;
+    color: #2c3e50;
+}
+
+.conceptos-grid{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+}
+
+.concepto{
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.concepto h3{
+    color: #3498db;
+    margin-bottom: 10px;
+}
+
+/*Sección de galería: 1200px X 400px(3 imagenes)*/
+
+.galeria{
+    width: 1200px;
+    height: 400px;
+    padding: 40px 20px;
+    background-color: white;
+}
+
+.galeria h2{
+    text-align: center;
+    margin-bottom: 30px;
+    color: #2c3e50;
+}
+
+.galeria-grid{
+    display: flex;
+    justify-content: space-between;
+}
+
+.imagen{
+    width: 380px;
+    height: 250px;
+    background-color: #bdc3c7;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #7f8c8d;
+    font-weight: bold;
+}
+
+/*Sección multimedia: 1200px X 400px(video y audio)*/
+
+.multimedia{
+    width: 1200px;
+    padding: 30px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+    margin-bottom: 30px;
+}
+
+.multimedia-container{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.video-section{
+    height: 300px;
+}
+
+.video-container{
+    height: 100%;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.video-container video{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/*MEDIDAS CAJA AUDIO: 555px X 300px*/
+
+.audio-section{
+    height: 300px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #f5f7fa 0%, #e4edf5 100%);
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.audio-container{
+    width: 100%;
+    margin-top: 20px;
+}
+
+.audio-container audio{
+    width: 100%;
+}
+
+/*Pie de Página:1200px x 150px*/
+
+footer{
+    width: 1200px;
+    height: 150px;
+    background-color: #3298ff;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
